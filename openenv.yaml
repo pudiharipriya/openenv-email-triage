@@ -1,0 +1,4 @@
+name: "email-triage"
+version: "1.0.0"
+description: "A business environment where the agent acts as a customer support assistant routing incoming customer inquiry emails to appropriate departments according to content and urgency."
+entrypoint: "env:EmailTriageEnv"
